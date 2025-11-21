@@ -41,8 +41,8 @@ Both programs will print the converted timestamp in human-readable form.
 
 ## 📁 File List
 
-* `UnixTimestampToTime/src/MsToTime.cpp` — Milliseconds-to-time converter
-* `UnixTimestampToTime/src/SecToTime.cpp` — Seconds-to-time converter
+* `UnixTimestampToTime/src/c++/MsToTime.cpp` — Milliseconds-to-time converter
+* `UnixTimestampToTime/src/c++/SecToTime.cpp` — Seconds-to-time converter
 
 ---
 
